@@ -1,0 +1,3 @@
+representation,classifier,test_accuracy
+TF-IDF,LinearSVC,0.899
+Word2Vec,LinearSVC,0.497

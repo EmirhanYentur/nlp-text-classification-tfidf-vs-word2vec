@@ -6,7 +6,6 @@ __pycache__/
 .Python
 *.egg-info/
 .pytest_cache/
-.ipynb_checkpoints/
 
 # Virtual environments
 venv/
@@ -25,29 +24,20 @@ ENV/
 Thumbs.db
 desktop.ini
 
-# Project-specific
-# Keep CSVs in data/emotion/ tracked, ignore everything else under data/
-data/cache/
-data/raw/
-*.cache
-*.tmp
+# Office lock / temp files
+~$*
 
-# NLTK data (user installs locally)
+# NLTK / HuggingFace caches (regenerated locally)
 nltk_data/
+.cache/
+huggingface/
 
-# Model artifacts (regenerate from code)
+# Trained model artifacts (regenerate from notebook)
 *.model
 *.bin
 *.kv
 models/
 
-# Jupyter
-.ipynb_checkpoints
+# Jupyter checkpoints
+.ipynb_checkpoints/
 */.ipynb_checkpoints/*
-
-# HuggingFace cache (if used later)
-.cache/
-huggingface/
-
-# Old folder (will be removed)
-emotion_dataset/
